@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+input {
+    padding: 10px;
+    width: 65%;
+    border: 1px solid gray;
+}
+
+button {
+    padding: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+li {
+    padding: 10px;
+    text-align: left;
+    margin-top: 10px;
+}
+
+.delete {
+    background-color: red;
+    float: right;
+}
